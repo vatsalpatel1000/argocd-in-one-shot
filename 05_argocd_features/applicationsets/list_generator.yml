@@ -26,7 +26,7 @@ spec:
         targetRevision: main
         path: '{{path}}'                # resolved from element
       destination:
-        server: https://kubernetes.default.svc
+        server: https://kubernetes.default.svc                                  # k8s cluster ip:port
         namespace: default
       syncPolicy:
         automated:
